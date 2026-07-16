@@ -529,3 +529,86 @@ a {
     border-color: #22d3ee;
     transition: border-color 0.2s ease;
 }
+.footer{
+    text-align: center;
+}
+
+/* ===== Section Headings ===== */
+
+.section-label{
+    font-size: 36px;
+    font-weight: 700;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.section-label::after{
+    content: "";
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: #22d3ee;
+    margin: 12px auto 0;
+    border-radius: 50px;
+}
+
+/* ===== Projects ===== */
+
+.card-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.card-content h1{
+    font-size: 24px;
+    margin-bottom: 15px;
+    color:#22d3ee;
+}
+
+.card-content p{
+    color:#cbd5e1;
+    margin-bottom:20px;
+}
+
+.read-more{
+    color:#22d3ee;
+    font-weight:600;
+}
+
+/* ===== Skills ===== */
+
+.skill-group{
+    background:#0f172a;
+    border:1px solid #334155;
+    border-radius:12px;
+    padding:25px;
+}
+
+.skill-group:hover{
+    border-color:#22d3ee;
+    transition:.3s;
+}
+
+.tag-list{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    list-style:none;
+    margin-top:15px;
+}
+
+.tag-list li{
+    background:#1e293b;
+    color:#fff;
+    padding:8px 14px;
+    border-radius:8px;
+    border:1px solid #334155;
+}
+
+.tag-list li:hover{
+    border-color:#22d3ee;
+}
